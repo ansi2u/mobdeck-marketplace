@@ -1,0 +1,52 @@
+{
+  "kind": "plugin",
+  "author": "MobDeck",
+  "summary": "Navigate tabs and search in your browser.",
+  "manifest": {
+    "schemaVersion": 1,
+    "id": "browser",
+    "name": "Web browser",
+    "version": "1.0.0",
+    "actions": [
+      {
+        "id": "new-tab",
+        "label": "New tab",
+        "icon": "browser",
+        "keys": [
+          "Ctrl",
+          "T"
+        ],
+        "macKeys": [
+          "Meta",
+          "T"
+        ]
+      },
+      {
+        "id": "find",
+        "label": "Find on page",
+        "icon": "find",
+        "keys": [
+          "Ctrl",
+          "F"
+        ],
+        "macKeys": [
+          "Meta",
+          "F"
+        ]
+      },
+      {
+        "id": "reload",
+        "label": "Reload page",
+        "icon": "browser",
+        "keys": [
+          "Ctrl",
+          "R"
+        ],
+        "macKeys": [
+          "Meta",
+          "R"
+        ]
+      }
+    ]
+  }
+}

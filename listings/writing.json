@@ -1,0 +1,97 @@
+{
+  "kind": "template",
+  "author": "MobDeck",
+  "summary": "Two pages of writing and editing keys.",
+  "manifest": {
+    "schemaVersion": 1,
+    "id": "writing",
+    "name": "Writing desk",
+    "version": "1.0.0",
+    "actions": [
+      {
+        "id": "undo",
+        "page": "Edit",
+        "label": "Undo",
+        "icon": "undo",
+        "keys": [
+          "Ctrl",
+          "Z"
+        ],
+        "macKeys": [
+          "Meta",
+          "Z"
+        ]
+      },
+      {
+        "id": "copy",
+        "page": "Edit",
+        "label": "Copy",
+        "icon": "copy",
+        "keys": [
+          "Ctrl",
+          "C"
+        ],
+        "macKeys": [
+          "Meta",
+          "C"
+        ]
+      },
+      {
+        "id": "paste",
+        "page": "Edit",
+        "label": "Paste",
+        "icon": "paste",
+        "keys": [
+          "Ctrl",
+          "V"
+        ],
+        "macKeys": [
+          "Meta",
+          "V"
+        ]
+      },
+      {
+        "id": "bold",
+        "page": "Format",
+        "label": "Bold",
+        "icon": "notepad",
+        "keys": [
+          "Ctrl",
+          "B"
+        ],
+        "macKeys": [
+          "Meta",
+          "B"
+        ]
+      },
+      {
+        "id": "italic",
+        "page": "Format",
+        "label": "Italic",
+        "icon": "notepad",
+        "keys": [
+          "Ctrl",
+          "I"
+        ],
+        "macKeys": [
+          "Meta",
+          "I"
+        ]
+      },
+      {
+        "id": "link",
+        "page": "Format",
+        "label": "Insert link",
+        "icon": "browser",
+        "keys": [
+          "Ctrl",
+          "K"
+        ],
+        "macKeys": [
+          "Meta",
+          "K"
+        ]
+      }
+    ]
+  }
+}

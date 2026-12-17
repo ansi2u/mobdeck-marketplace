@@ -1,0 +1,25 @@
+{
+  "kind": "plugin",
+  "author": "MobDeck",
+  "summary": "Start a PowerPoint slideshow with F5 on Windows or Command+Shift+Return on Mac.",
+  "manifest": {
+    "schemaVersion": 1,
+    "id": "presentation",
+    "name": "Presentation",
+    "version": "1.0.0",
+    "actions": [
+      {
+        "id": "start",
+        "label": "Start slideshow",
+        "keys": [
+          "F5"
+        ],
+        "macKeys": [
+          "Meta",
+          "Shift",
+          "Enter"
+        ]
+      }
+    ]
+  }
+}

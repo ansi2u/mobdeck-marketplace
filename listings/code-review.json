@@ -1,0 +1,103 @@
+{
+  "kind": "template",
+  "author": "MobDeck",
+  "summary": "Two pages of keys for reviewing code.",
+  "manifest": {
+    "schemaVersion": 1,
+    "id": "code-review",
+    "name": "Code review",
+    "version": "1.0.0",
+    "actions": [
+      {
+        "id": "tabs",
+        "page": "Browser",
+        "label": "Next tab",
+        "icon": "next",
+        "keys": [
+          "Ctrl",
+          "Tab"
+        ],
+        "macKeys": [
+          "Ctrl",
+          "Tab"
+        ]
+      },
+      {
+        "id": "reopen",
+        "page": "Browser",
+        "label": "Reopen tab",
+        "icon": "undo",
+        "keys": [
+          "Ctrl",
+          "Shift",
+          "T"
+        ],
+        "macKeys": [
+          "Meta",
+          "Shift",
+          "T"
+        ]
+      },
+      {
+        "id": "search",
+        "page": "Browser",
+        "label": "Find on page",
+        "icon": "find",
+        "keys": [
+          "Ctrl",
+          "F"
+        ],
+        "macKeys": [
+          "Meta",
+          "F"
+        ]
+      },
+      {
+        "id": "open",
+        "page": "VS Code",
+        "label": "Quick open",
+        "icon": "explorer",
+        "keys": [
+          "Ctrl",
+          "P"
+        ],
+        "macKeys": [
+          "Meta",
+          "P"
+        ]
+      },
+      {
+        "id": "symbol",
+        "page": "VS Code",
+        "label": "Go to symbol",
+        "icon": "vscode",
+        "keys": [
+          "Ctrl",
+          "Shift",
+          "O"
+        ],
+        "macKeys": [
+          "Meta",
+          "Shift",
+          "O"
+        ]
+      },
+      {
+        "id": "project",
+        "page": "VS Code",
+        "label": "Search project",
+        "icon": "find",
+        "keys": [
+          "Ctrl",
+          "Shift",
+          "F"
+        ],
+        "macKeys": [
+          "Meta",
+          "Shift",
+          "F"
+        ]
+      }
+    ]
+  }
+}

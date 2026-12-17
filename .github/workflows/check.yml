@@ -1,0 +1,26 @@
+name: Listing review
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22
+      - name: Restrict changed paths
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git diff --no-renames --name-only -z "$BASE_SHA" HEAD > /tmp/changed
+          node -e 'const f=require("fs");const names=f.readFileSync("/tmp/changed","utf8").split("\0").filter(Boolean);if(!names.length||names.some(x=>!/^listings\/[a-z][a-z0-9-]*\.json$/.test(x)))process.exit(1)'
+      - run: node check.mjs

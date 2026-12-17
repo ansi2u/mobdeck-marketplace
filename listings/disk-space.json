@@ -1,0 +1,28 @@
+{
+  "kind": "widget",
+  "author": "MobDeck",
+  "summary": "Show disk use from a separately run publisher.",
+  "manifest": {
+    "schemaVersion": 2,
+    "id": "disk-space",
+    "name": "Disk space",
+    "version": "1.0.0",
+    "permissions": [
+      "feed.receive"
+    ],
+    "widgets": [
+      {
+        "id": "used",
+        "label": "Disk used",
+        "source": "feed",
+        "kind": "meter"
+      },
+      {
+        "id": "free",
+        "label": "Available",
+        "source": "feed",
+        "kind": "text"
+      }
+    ]
+  }
+}

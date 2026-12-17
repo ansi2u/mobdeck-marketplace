@@ -1,0 +1,28 @@
+{
+  "kind": "widget",
+  "author": "MobDeck",
+  "summary": "Show CPU use and system uptime.",
+  "manifest": {
+    "schemaVersion": 2,
+    "id": "system-essentials",
+    "name": "System Essentials",
+    "version": "1.0.0",
+    "permissions": [
+      "system.read"
+    ],
+    "widgets": [
+      {
+        "id": "cpu",
+        "label": "CPU",
+        "source": "cpu",
+        "kind": "meter"
+      },
+      {
+        "id": "uptime",
+        "label": "Uptime",
+        "source": "uptime",
+        "kind": "text"
+      }
+    ]
+  }
+}

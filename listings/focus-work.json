@@ -1,0 +1,52 @@
+{
+  "kind": "template",
+  "author": "MobDeck",
+  "summary": "Editing and navigation controls arranged across two pages.",
+  "manifest": {
+    "schemaVersion": 1,
+    "id": "focus-work",
+    "name": "Focus Work",
+    "version": "1.0.0",
+    "actions": [
+      {
+        "id": "save",
+        "label": "Save",
+        "keys": [
+          "Ctrl",
+          "S"
+        ],
+        "macKeys": [
+          "Meta",
+          "S"
+        ],
+        "page": "Editing"
+      },
+      {
+        "id": "undo",
+        "label": "Undo",
+        "keys": [
+          "Ctrl",
+          "Z"
+        ],
+        "macKeys": [
+          "Meta",
+          "Z"
+        ],
+        "page": "Editing"
+      },
+      {
+        "id": "find",
+        "label": "Find",
+        "keys": [
+          "Ctrl",
+          "F"
+        ],
+        "macKeys": [
+          "Meta",
+          "F"
+        ],
+        "page": "Navigation"
+      }
+    ]
+  }
+}

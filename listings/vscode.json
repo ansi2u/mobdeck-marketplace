@@ -1,0 +1,54 @@
+{
+  "kind": "plugin",
+  "author": "MobDeck",
+  "summary": "Navigate and search in Visual Studio Code.",
+  "manifest": {
+    "schemaVersion": 1,
+    "id": "vscode",
+    "name": "Visual Studio Code",
+    "version": "1.0.0",
+    "actions": [
+      {
+        "id": "palette",
+        "label": "Command palette",
+        "icon": "vscode",
+        "keys": [
+          "Ctrl",
+          "Shift",
+          "P"
+        ],
+        "macKeys": [
+          "Meta",
+          "Shift",
+          "P"
+        ]
+      },
+      {
+        "id": "find",
+        "label": "Find in file",
+        "icon": "find",
+        "keys": [
+          "Ctrl",
+          "F"
+        ],
+        "macKeys": [
+          "Meta",
+          "F"
+        ]
+      },
+      {
+        "id": "save",
+        "label": "Save file",
+        "icon": "save",
+        "keys": [
+          "Ctrl",
+          "S"
+        ],
+        "macKeys": [
+          "Meta",
+          "S"
+        ]
+      }
+    ]
+  }
+}

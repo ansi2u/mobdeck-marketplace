@@ -1,0 +1,28 @@
+{
+  "kind": "widget",
+  "author": "MobDeck",
+  "summary": "Show status and progress from a separately run publisher.",
+  "manifest": {
+    "schemaVersion": 2,
+    "id": "build-status",
+    "name": "Build Status",
+    "version": "1.0.0",
+    "permissions": [
+      "feed.receive"
+    ],
+    "widgets": [
+      {
+        "id": "state",
+        "label": "Build status",
+        "source": "feed",
+        "kind": "text"
+      },
+      {
+        "id": "progress",
+        "label": "Progress",
+        "source": "feed",
+        "kind": "meter"
+      }
+    ]
+  }
+}

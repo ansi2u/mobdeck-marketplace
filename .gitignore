@@ -1,0 +1,3 @@
+*.mobdeck-signing-key
+*.mobdeck-key
+node_modules/
